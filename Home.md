@@ -18,6 +18,7 @@
 * [gjn](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/gjn?direction=desc&sort=updated&state=open)
 * [loicgasser](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/loicgasser?direction=desc&sort=updated&state=open)
 * [oterral](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/oterral?direction=desc&sort=updated&state=open)
+* [procrastinatio](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/procrastinatio?direction=desc&sort=updated&state=open)
 * [sbrunner](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/sbrunner?direction=desc&sort=updated&state=open) 
 * [tonio](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/tonio?direction=desc&sort=updated&state=open)
 
