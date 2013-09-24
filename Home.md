@@ -9,6 +9,7 @@
 
 * [none](https://github.com/geoadmin/mf-geoadmin3/issues?assignee=none&direction=desc&sort=updated&state=open)
 * [tonio](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/tonio?direction=desc&sort=updated&state=open)
+* [sbrunner](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/sbrunner?direction=desc&sort=updated&state=open) 
 * [elemoine](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/elemoine?direction=desc&sort=updated&state=open)
 
 * [gjn](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/gjn?direction=desc&sort=updated&state=open)
