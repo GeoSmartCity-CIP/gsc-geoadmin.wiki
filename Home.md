@@ -4,7 +4,7 @@
 
 * Prio 1, then prio 2, then prio 3
 * Create unit tests if applicable
-* If fixed, assign tickets to David/Cédric and ask for testing.
+* If fixed, assign ticket to David/Cédric and ask for testing.
 * David/Cédric closes the ticket
 
 ## Issues assignment
