@@ -1,6 +1,15 @@
 # Welcome to the mf-geoadmin3 wiki!
 
+## Bugfixing procedure
+
+* Prio 1, then prio 2, then prio 3
+* Create unit tests if applicable
+
 ## Issues assignment
  
+[elemoine](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/elemoine?direction=desc&sort=updated&state=open)
+
+[gjn](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/gjn?direction=desc&sort=updated&state=open)
+[loicgasser](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/loicgasser?direction=desc&sort=updated&state=open)
 [cedricmoullet](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/cedricmoullet?direction=desc&sort=created&state=open)
 
