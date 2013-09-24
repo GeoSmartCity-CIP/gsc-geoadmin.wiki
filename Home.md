@@ -11,7 +11,6 @@
 * [tonio](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/tonio?direction=desc&sort=updated&state=open)
 * [elemoine](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/elemoine?direction=desc&sort=updated&state=open)
 
-
 * [gjn](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/gjn?direction=desc&sort=updated&state=open)
 * [loicgasser](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/loicgasser?direction=desc&sort=updated&state=open)
 * [davidoesch](https://github.com/geoadmin/mf-geoadmin3/issues/assigned/davidoesch?direction=desc&sort=updated&state=open)
