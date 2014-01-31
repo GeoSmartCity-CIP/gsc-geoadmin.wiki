@@ -3,6 +3,9 @@ Some links:
 GOOGLE SEO GUIDE
 https://static.googleusercontent.com/media/www.google.com/de//webmasters/docs/search-engine-optimization-starter-guide.pdf
 
+SITEMAP GUIDE
+https://support.google.com/webmasters/answer/156184
+
 URL GUIDE
 https://support.google.com/webmasters/answer/76329
 
