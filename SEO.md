@@ -12,6 +12,8 @@ https://support.google.com/webmasters/answer/76329
 AJAX CRAWLING
 https://developers.google.com/webmasters/ajax-crawling/?hl=fr
 
+BUT AVOID CLOAKING! https://support.google.com/webmasters/answer/66355
+
 
 https://support.google.com/webmasters/answer/79812?hl=en
 
