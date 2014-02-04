@@ -20,3 +20,7 @@ https://support.google.com/webmasters/answer/79812?hl=en
 HOW TO USE METATAGS
 http://searchenginewatch.com/article/2067564/How-To-Use-HTML-Meta-Tags
 
+SERVE STATIC
+http://backbonetutorials.com/seo-for-single-page-apps/
+http://thedigitalself.com/blog/seo-and-javascript-with-phantomjs-server-side-rendering
+
