@@ -24,3 +24,8 @@ SERVE STATIC
 http://backbonetutorials.com/seo-for-single-page-apps/
 http://thedigitalself.com/blog/seo-and-javascript-with-phantomjs-server-side-rendering
 
+TESTLINKS/SPIDERTOOLS
+http://www.feedthebot.com/tools/spider/
+
+SOME INFO AJAX CRAWLING
+http://blog.pamelafox.org/2013/05/frontend-architectures-server-side-html.html
