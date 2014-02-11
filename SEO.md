@@ -29,3 +29,8 @@ http://www.feedthebot.com/tools/spider/
 
 SOME INFO AJAX CRAWLING
 http://blog.pamelafox.org/2013/05/frontend-architectures-server-side-html.html
+
+PHANTOMJS, PYTHON, SELENIUM
+http://lfhck.com/question/414042/is-there-a-way-to-use-phantomjs-in-python
+http://stackoverflow.com/questions/13287490/is-there-a-way-to-use-phantomjs-in-python
+http://stackoverflow.com/questions/13944518/how-to-scrape-links-with-phantomjs
