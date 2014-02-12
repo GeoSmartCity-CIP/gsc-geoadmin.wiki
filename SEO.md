@@ -13,7 +13,7 @@ Permalink can be generated based on the following categories:
 1. Administrative units (cities, districts, cantons and npa)
 1. Layers
 1. Features (Addresses, national maps division etc...)
-1. Combinatory of categories (cities + hiking layer, cities + national map division)
+1. Combinatory of categories (cities + hiking layer, cities + national map division etc...)
 
 ## Metadata information
 Metadata information are placed in the meta information of the static metadata service. In order to avoid cloaking, the main map.geo.admin.ch is used.
