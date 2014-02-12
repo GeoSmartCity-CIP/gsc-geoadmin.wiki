@@ -9,6 +9,7 @@ The main objective of the SEO work is to provide crawlers information about the 
 # Strategy
 ## Permalink creation
 Permalink can be generated based on the following categories:
+
 1. Administrative units (cities, districts, cantons and npa)
 1. Layers
 1. Features (Addresses, national maps division etc...)
