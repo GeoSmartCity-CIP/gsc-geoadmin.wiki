@@ -1,4 +1,21 @@
+# Introduction
+The main objective of the SEO work is to provide crawlers information about the content of map.geo.admin.ch in order to let the user finds map.geo.admin.ch with a search engine.
+
+# Principles
+1. Create sitemaps containing permalinks
+2. Create a service adding static metadata information for the crawlers 
+3. Redirect crawlers to this service
+
 # Strategy
+## Permalink creation
+Permalink can be generated based on the following categories:
+1. Administrative units (cities, districts, cantons and npa)
+2. Layers
+3. Features (Addresses, national maps division etc...)
+4. Combinatory of categories (cities + hiking layer, cities + national map division)
+
+## Metadata information
+Metadata information are placed in the meta information of the static metadata service. In order to avoid cloaking, the main map.geo.admin.ch is used.
 
 # Documentation
 
