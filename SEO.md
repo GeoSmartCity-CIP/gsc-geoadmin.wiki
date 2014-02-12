@@ -3,16 +3,16 @@ The main objective of the SEO work is to provide crawlers information about the 
 
 # Principles
 1. Create sitemaps containing permalinks
-2. Create a service adding static metadata information for the crawlers 
-3. Redirect crawlers to this service
+1. Create a service adding static metadata information for the crawlers 
+1. Redirect crawlers to this service
 
 # Strategy
 ## Permalink creation
 Permalink can be generated based on the following categories:
 1. Administrative units (cities, districts, cantons and npa)
-2. Layers
-3. Features (Addresses, national maps division etc...)
-4. Combinatory of categories (cities + hiking layer, cities + national map division)
+1. Layers
+1. Features (Addresses, national maps division etc...)
+1. Combinatory of categories (cities + hiking layer, cities + national map division)
 
 ## Metadata information
 Metadata information are placed in the meta information of the static metadata service. In order to avoid cloaking, the main map.geo.admin.ch is used.
