@@ -1,1 +1,1 @@
-![Swimlane Diagram](http://i.imgur.com/ac6uBxk.jpg)
+[Big image](http://i.imgur.com/ac6uBxk.jpg)![Swimlane Diagram](http://i.imgur.com/ac6uBxk.jpg)
