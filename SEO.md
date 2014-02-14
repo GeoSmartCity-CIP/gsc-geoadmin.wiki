@@ -18,6 +18,9 @@ Permalink can be generated based on the following categories:
 ## Metadata information
 Metadata information are placed in the meta information of the static metadata service. In order to avoid cloaking, the main map.geo.admin.ch is used.
 
+# Technical details
+[How the crawler will get his snapshot](https://github.com/geoadmin/mf-geoadmin3/wiki/Flow-of-crawling-request)
+
 # Documentation
 
 GOOGLE SEO GUIDE
