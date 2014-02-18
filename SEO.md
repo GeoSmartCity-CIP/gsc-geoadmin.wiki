@@ -35,13 +35,13 @@ https://support.google.com/webmasters/answer/76329
 AJAX CRAWLING
 https://developers.google.com/webmasters/ajax-crawling/?hl=fr
 
-BUT AVOID CLOAKING! https://support.google.com/webmasters/answer/66355
-
-
+BUT AVOID CLOAKING!
+https://support.google.com/webmasters/answer/66355
 https://support.google.com/webmasters/answer/79812?hl=en
 
 HOW TO USE METATAGS
 http://searchenginewatch.com/article/2067564/How-To-Use-HTML-Meta-Tags
+Title and Description: https://support.google.com/webmasters/answer/35624?rd=1
 
 SERVE STATIC
 http://backbonetutorials.com/seo-for-single-page-apps/
