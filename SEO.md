@@ -43,6 +43,7 @@ HOW TO USE METATAGS
 http://searchenginewatch.com/article/2067564/How-To-Use-HTML-Meta-Tags
 Title and Description: https://support.google.com/webmasters/answer/35624?rd=1
 
+DO WE NEED THE MODIFIED/IF HTTP HEADER TAG?: http://www.feedthebot.com/ifmodified.html
 SERVE STATIC
 http://backbonetutorials.com/seo-for-single-page-apps/
 http://thedigitalself.com/blog/seo-and-javascript-with-phantomjs-server-side-rendering
