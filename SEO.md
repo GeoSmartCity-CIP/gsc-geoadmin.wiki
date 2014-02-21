@@ -32,6 +32,9 @@ https://support.google.com/webmasters/answer/156184
 URL GUIDE
 https://support.google.com/webmasters/answer/76329
 
+USE RICH SNIPPETS
+https://support.google.com/webmasters/answer/99170?hl=en
+
 AJAX CRAWLING
 https://developers.google.com/webmasters/ajax-crawling/?hl=fr
 
