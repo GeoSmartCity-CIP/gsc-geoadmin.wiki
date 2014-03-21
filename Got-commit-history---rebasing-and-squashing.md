@@ -1,6 +1,47 @@
 [Why squash commits and take care of your commit history?](http://blog.izs.me/post/37650663670/git-rebase)
 
-# gjn's approach
+# Simplest approach (squashes everything into one commit)
+
+## Commands
+```
+git checkout master
+git fetch origin
+git merge origin master
+git checkout dev_branch_to_squash
+git reset master
+git add .
+git commit -m "blabla"
+git push -f origin dev_branch_to_squash
+```
+
+##Explained
+Make sure your repo is up to date:
+```
+git checkout master
+git fetch origin
+git merge origin master
+```
+
+Switch to the branch you want to squash:
+```
+git checkout dev_branch_to_squash
+```
+
+Let dev_branch_to_squash branch point to master:
+```
+git reset master
+```
+
+This leaves are your changes you did on dev_test as changes in your working directory. Now you can choose what to add and create the commits you want. If you want to create one commit with all your changes, to this:
+
+```
+git add .
+git commit -m "blabla"
+```
+
+Now you can force push.
+
+# Approach with more options (select what to squash)
 Make sure your repo is up to date:
 ```
 git checkout master
@@ -10,7 +51,7 @@ git merge origin master
 
 Switch to the branch you want to squash:
 ```
-git merge dev_test
+git checkout dev_test
 ```
 
 Start a git rebase in interactive mode:
