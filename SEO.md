@@ -22,9 +22,9 @@ Metadata information are placed in the meta information of the static metadata s
 ### Technical Overview
 [How the crawler will get his snapshot](https://github.com/geoadmin/mf-geoadmin3/wiki/Flow-of-crawling-request)
 ### Details
-#### We are using meta tag `fragment` to trigger the web crawlers to append `_escaped_fragment_=` parameter to the requested URL. See https://github.com/gjn/mf-geoadmin3/blob/master/src/index.mako.html#L25
-#### The webcrawler will crawl the url including the `_escaped_fragment_=` parameter. If apache detects such an url, it will redirect to the snapshot service. See https://github.com/gjn/mf-geoadmin3/blob/master/apache/app.mako-dot-conf#L30
-#### The snapshot service will launch a phantomJS service and will call the URL with the `snapshot=true` parameter. This will trigger the meta-data inclusion into the map. See https://github.com/gjn/mf-geoadmin3/blob/master/src/components/seo/SeoDirective.js#L77 What data is included is described above.
+1. We are using meta tag `fragment` to trigger the web crawlers to append `_escaped_fragment_=` parameter to the requested URL. See https://github.com/gjn/mf-geoadmin3/blob/master/src/index.mako.html#L25
+1. The webcrawler will crawl the url including the `_escaped_fragment_=` parameter. If apache detects such an url, it will redirect to the snapshot service. See https://github.com/gjn/mf-geoadmin3/blob/master/apache/app.mako-dot-conf#L30
+1. The snapshot service will launch a phantomJS service and will call the URL with the `snapshot=true` parameter. This will trigger the meta-data inclusion into the map. See https://github.com/gjn/mf-geoadmin3/blob/master/src/components/seo/SeoDirective.js#L77 What data is included is described above.
 
 # References
 
