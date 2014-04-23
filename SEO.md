@@ -24,7 +24,7 @@ Metadata information are placed in a special popup instance at the start of the 
 
 This approach allows the crawlers to index links found in our sitemaps (category A), but also links found in the wild (category B), like twitter, facebook, blogs, journals, etc. Category B links usually increase the ranking of a given link.
 
-### What's currently done (snapshot=true)
+### Parameters that add metadata for crawlers
 1. `layers` - we fetch all metainformation (i button in application) of every layer specified and add it to the metadata popup. As this is on top, Google is already using this information in the description of the results. See https://www.google.ch/?gws_rd=cr&ei=zK5XU4GqEcmMtAbe5IGADQ#q=map+Holzvorrat+(Schweizerisches+Landesforstinventar)&safe=off
 
 ### More ideas
