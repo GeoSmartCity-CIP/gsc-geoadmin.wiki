@@ -6,12 +6,16 @@ The main objective of the SEO work is to provide crawlers information about the 
 1. Create a service adding static metadata information for the crawlers 
 1. Redirect crawlers to this service
 
-# Strategy
+# Implementation
 ## Create sitemaps containing permalinks
-Permalink can be generated based on the following categories:
 
+### Current Sitemaps
+1. All public topics
+1. All layers of all public topics
+1. The above in all 4 languages
+
+### Ideas for other sitemap permalinks
 1. Administrative units (cities, districts, cantons and npa)
-1. Layers
 1. Features (Addresses, national maps division etc...)
 1. Combinatory of categories (cities + hiking layer, cities + national map division etc...)
 
