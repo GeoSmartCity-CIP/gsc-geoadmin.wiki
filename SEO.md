@@ -26,7 +26,7 @@ Metadata information are placed in the meta information of the static metadata s
 1. `layers` - we fetch all metainformation (i button in application) of every layer specified and add it to the metadata popup. As this is on top, Google is already using this information in the description of the results. See https://www.google.ch/?gws_rd=cr&ei=zK5XU4GqEcmMtAbe5IGADQ#q=map+Holzvorrat+(Schweizerisches+Landesforstinventar)&safe=off
 
 ### More ideas
-1. swissearch parameter (should/could be automatic. Verify once in master)
+1. swissearch parameter (wait until https://github.com/geoadmin/mf-geoadmin3/pull/1347 is in master. Adapt because of timing...)
 2. use y/x[/zoom] parameter to geolocate the map (insert municipal or location name[s] to metadata)
 3. Topics -> some topics have default active layers -> add these to the metadata
 4. Features -> if features are specified in the URL, add these to the metadata
