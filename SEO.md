@@ -29,9 +29,9 @@ This approach allows the crawlers to index links found in our sitemaps (category
 
 ### More ideas
 1. swissearch parameter -> PR ready (https://github.com/geoadmin/mf-geoadmin3/pull/1369)
-2. use y/x[/zoom] parameter to geolocate the map (insert municipal or location name[s] to metadata)
-3. Topics -> some topics have default active layers -> add these to the metadata
-4. Features -> if features are specified in the URL, add these to the metadata
+1. Features -> if features are specified in the URL, add these to the metadata -> PR ready (https://github.com/geoadmin/mf-geoadmin3/pull/1384)
+1. use y/x[/zoom] parameter to geolocate the map (insert municipal or location name[s] to metadata)
+1. Topics -> some topics have default active layers -> add these to the metadata
 
 ## Redirect crawlers to this service
 ### Technical Overview
