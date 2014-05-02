@@ -30,7 +30,7 @@ This approach allows the crawlers to index links found in our sitemaps (category
 ### More ideas
 1. swissearch parameter -> PR ready (https://github.com/geoadmin/mf-geoadmin3/pull/1369)
 1. Features -> if features are specified in the URL, add these to the metadata -> PR ready (https://github.com/geoadmin/mf-geoadmin3/pull/1384)
-1. use y/x[/zoom] parameter to geolocate the map (insert municipal or location name[s] to metadata) (location layers to be used: layers=ch.swisstopo-vd.ortschaftenverzeichnis_plz,ch.swisstopo.swissboundaries3d-gemeinde-flaeche.fill,ch.swisstopo.swissboundaries3d-bezirk-flaeche.fill,ch.swisstopo.swissboundaries3d-kanton-flaeche.fill,ch.swisstopo.vec200-names-namedlocation,ch.bfs.gebaeude_wohnungs_register
+1. use y/x[/zoom] parameter to geolocate the map (insert municipal or location name[s] to metadata) [location layers to be used](http://map.geo.admin.ch/?X=150074.99&Y=652030.53&zoom=3&lang=de&topic=ech&bgLayer=ch.swisstopo.pixelkarte-farbe&layers=ch.swisstopo-vd.ortschaftenverzeichnis_plz,ch.swisstopo.vec200-names-namedlocation,ch.bfs.gebaeude_wohnungs_register,ch.swisstopo.swissboundaries3d-gemeinde-flaeche.fill,ch.swisstopo.swissboundaries3d-bezirk-flaeche.fill,ch.swisstopo.swissboundaries3d-kanton-flaeche.fill&layers_opacity=0.75,1,1,1,1,1)
 1. Topics -> some topics have default active layers -> add these to the metadata
 
 ## Redirect crawlers to this service
