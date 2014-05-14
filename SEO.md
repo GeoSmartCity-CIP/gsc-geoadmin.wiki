@@ -26,11 +26,12 @@ This approach allows the crawlers to index links found in our sitemaps (category
 
 ### Parameters that add metadata for crawlers
 1. `layers` - we fetch all metainformation (i button in application) of every layer specified and add it to the metadata popup. As this is on top, Google is already using this information in the description of the results. See https://www.google.ch/?gws_rd=cr&ei=zdFXU_qvFITdtAb79YCIDA#q=map+geo+agnes&safe=off
+1. swissearch parameter -> as this automatically opens the results of the search terms, these results will be visible for the web crawlers and will be indixed accordingly.
+1. Features -> if features are specified in the URL (as layerId=featureid1,featureid2), the htmlpopup of these features are added to the injected data
+1. use y/x[/zoom] parameter to geolocate the map. This injects location data based on Y, X and zoom values of the permlink. It only happesn when >= 5. Add all results of an identify request @ Y, X with following layers (pixel tolerance 10 pixels): 'ch.swisstopo-vd.ortschaftenverzeichnis_plz', 'ch.swisstopo.swissboundaries3d-gemeinde-flaeche.fill', 'ch.swisstopo.swissboundaries3d-bezirk-flaeche.fill', 'ch.swisstopo.swissboundaries3d-kanton-flaeche.fill'. Also, add x number of closest results from search request with bounding box of 4km^2 around Y,X with following layers), 'ch.swisstopo.vec200-names-namedlocation' -> x = 3 and 'ch.bfs.gebaeude_wohnungs_register' -> x = 1 PR ready. Those names are inserted inside a link tag (a) with the href being the requested url.
 
 ### More ideas
-1. swissearch parameter -> PR ready (https://github.com/geoadmin/mf-geoadmin3/pull/1369)
-1. Features -> if features are specified in the URL, add these to the metadata -> PR ready (https://github.com/geoadmin/mf-geoadmin3/pull/1384)
-1. use y/x[/zoom] parameter to geolocate the map (insert municipal or location name[s] to metadata) [location layers to be used](http://map.geo.admin.ch/?X=150074.99&Y=652030.53&zoom=3&lang=de&topic=ech&bgLayer=ch.swisstopo.pixelkarte-farbe&layers=ch.swisstopo-vd.ortschaftenverzeichnis_plz,ch.swisstopo.vec200-names-namedlocation,ch.bfs.gebaeude_wohnungs_register,ch.swisstopo.swissboundaries3d-gemeinde-flaeche.fill,ch.swisstopo.swissboundaries3d-bezirk-flaeche.fill,ch.swisstopo.swissboundaries3d-kanton-flaeche.fill&layers_opacity=0.75,1,1,1,1,1)
+
 1. Topics -> some topics have default active layers -> add these to the metadata
 
 ## Redirect crawlers to this service
