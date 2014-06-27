@@ -1,7 +1,7 @@
 # Continous Integration
 
 ## State
-Travis is used for continous integration. It's great to checks
+Travis is used for continous integration. It's great to check
 - project can be build
 - functional unit tests are succesfull
 
