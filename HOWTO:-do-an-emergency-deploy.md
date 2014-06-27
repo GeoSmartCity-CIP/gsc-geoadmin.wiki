@@ -8,7 +8,7 @@ An emergency deploy can be done at any time, regardless of what happened or happ
 - Commit the changes: `git add . && git commmit -m "blabla"`
 - Push your branch: `git push origin r_release_branch`
 - Now git is read. Use the deploy scripts https://github.com/geoadmin/deploy
-- **IMPORTANT** adapt the branch in this by replacing **master** with **r_release_branch**. 
+- **IMPORTANT** adapt the branch in these scripts by replacing **master** with **r_release_branch**. 
 - Run the script, integration first, test, production later, test.
 
 That's it.
