@@ -1,5 +1,5 @@
 # Introduction
-The main objective of the SEO work is to provide crawlers information about the content of map.geo.admin.ch in order to let the user finds map.geo.admin.ch with a search engine.
+The main objective of the SEO (Search Engine Optimization) work is to provide crawlers information about the content of map.geo.admin.ch in order to let the user finds map.geo.admin.ch with a search engine.
 
 # Principles
 1. Create sitemaps containing permalinks
