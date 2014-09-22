@@ -27,6 +27,7 @@ Be sure to load the BROWSERSTACK_USER and BROWSERSTACK_PASSWORD environment vari
 `});`   
 
 See : https://code.google.com/p/selenium/wiki/WebDriverJs for more functions
+or http://selenium-suresh.blogspot.ch/2012/09/selenium-web-driver-command-list.html
 
 ## Available Webdrivers 
 
