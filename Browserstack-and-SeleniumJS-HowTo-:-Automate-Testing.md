@@ -17,11 +17,11 @@ Be sure to load the BROWSERSTACK_USER and BROWSERSTACK_PASSWORD environment vari
 `driver.manage().window().resize(x,y);`
 ### Load a page / Refresh  
 `driver.get(target + '/?lang=de');`
-### click on an element found in the page using xpath  
+### Click on an element found in the page using xpath  
 `driver.findElement(webdriver.By.xpath("//*[@id='pulldown']")).click();` 
-### push keys in a field found in the page using xpath  
+### Push keys in a field found in the page using xpath  
 `driver.findElement(webdriver.By.xpath("//*[@type='search']")).sendKeys('Bern');`  
-### compare two URLS (require assert module)
+### Compare two URLS (require assert module)
 `driver.getCurrentUrl().then(function(url) {`  
  `assert.ok(url.indexOf(QUERYSTRING_OF_BERN) > -1);`  
 `});`   
@@ -36,7 +36,7 @@ See : https://www.browserstack.com/automate/capabilities
 ### tests.js actual state
 * Webdrivers are generated (Capabilities)
 
-* tests are loaded
+* Tests are loaded
 
 * Browserstack sessions are created (one for each webdriver)
 
