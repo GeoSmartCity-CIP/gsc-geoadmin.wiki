@@ -6,7 +6,7 @@ A simple test can be run using
 
 `node tests.js -t http://map.geo.admin.ch`
 
-in the folder 'test/selenium/'
+in the folder `test/selenium/`
 
 Be sure to load the BROWSERSTACK_USER and BROWSERSTACK_PASSWORD environment variables locally.
 
