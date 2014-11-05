@@ -28,7 +28,7 @@ _* twitter:label1_
 _* twitter:data2_
 _* twitter:label2_
 
-### Open Graph Data
+### [Open Graph Data](http://ogp.me/)
 * og:title
 * og:type
 * og:image
@@ -41,10 +41,10 @@ _* twitter:label2_
 * fb:admins (for an existing related facebook page)
 
 ### [Google plus specific tags](http://www.google.com/webmasters/tools/richsnippets)
-*itemprop="name"
-*itemprop="description"
-*itemprop="image"
-*g+ publisher (for an existing related google+ page)
+* itemprop="name"
+* itemprop="description"
+* itemprop="image"
+* g+ publisher (for an existing related google+ page)
 
 # References
 KnowEm SMO
