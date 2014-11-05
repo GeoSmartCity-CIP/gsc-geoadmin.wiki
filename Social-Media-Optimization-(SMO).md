@@ -23,10 +23,10 @@ In the HTML head, it is mandatory to have at least the first two tags:
 * twitter:description
 * twitter:creator
 * twitter:image
-_* twitter:data1_
-_* twitter:label1_
-_* twitter:data2_
-_* twitter:label2_
+* _twitter:data1_
+* _twitter:label1_
+* _twitter:data2_
+* _twitter:label2_
 
 ### [Open Graph Data](http://ogp.me/)
 * og:title
