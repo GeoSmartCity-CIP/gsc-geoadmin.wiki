@@ -16,7 +16,7 @@ In the HTML head, it is mandatory to have at least the first two tags:
 * Keywords 
 * News_keywords 
 
-### [Twitter meta-tags](href=https://dev.twitter.com/docs/cards/validation/validator)
+### [Twitter meta-tags](https://dev.twitter.com/docs/cards/validation/validator)
 * twitter:card
 * twitter:site
 * twitter:title
