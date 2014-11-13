@@ -8,7 +8,7 @@ Go to **http://smo.knowem.com/** if you wan't to assess the quality of your webs
 
 # Implementation
 ## Create meta tags
- `<meta name="description" content="map.geo.admin.ch est la plateforme cartographique de la Confédération suisse"/>
+ `<meta name="description" content="map.geo.admin.ch est la plateforme cartographique de la Confédération suisse"/>`
 ### HTML current meta-tags
 In the HTML head, it is mandatory to have at least the first two tags:
 * Title 
@@ -58,6 +58,7 @@ http://www.google.com/webmasters/tools/richsnippets
 
 TWITTER
 https://dev.twitter.com/docs/cards/validation/validator
+https://twittercommunity.com/t/how-long-does-it-take-for-a-twitter-card-approval/22202
 
 Open Graph Data
 http://ogp.me/
