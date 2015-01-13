@@ -7,6 +7,7 @@
 * CSS
 * HTML 5
 * AppCache
+* JPG, PNG, SVG
 * Improvements
 
 ## Javascript
@@ -24,6 +25,13 @@ HTML 5 Rocks
 ## AppCache
 AppCache on HTML 5 Rocks
  * http://www.html5rocks.com/en/tutorials/appcache/beginner/?redirect_from_locale=fr
+
+## JPG, PNG, SVG
+PNG: tinyPNG
+ * https://tinypng.com/
+
+SVG: How to scale?
+ * http://css-tricks.com/scale-svg/
 
 ## Potential Improvements
 Google dev Pagespeed insights
