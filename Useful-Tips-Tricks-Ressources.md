@@ -9,6 +9,7 @@
 * AppCache
 * JPG, PNG, SVG
 * Improvements
+* General web tools
 
 ## Javascript
 ## OpenLayers
@@ -37,3 +38,6 @@ SVG: How to scale?
 Google dev Pagespeed insights
  * https://developers.google.com/speed/pagespeed/insights/?url=http%3A%2F%2Fmap.geo.admin.ch%2F
 
+## General WebTools
+Can I use ?
+ * http://caniuse.com/
