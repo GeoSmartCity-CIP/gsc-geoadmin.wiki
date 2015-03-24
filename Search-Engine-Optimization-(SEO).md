@@ -6,10 +6,10 @@ The main objective of the SEO (Search Engine Optimization) work is to provide cr
 1. Assure metadata (page title, keywords, description, twitter/fb tags) is correct and available
 1. Bot detection: `_escaped_fragment_=` parameter
 1. Snapshot based (until August 2014)
-a. Create a service adding static metadata information for the crawlers 
-b. Redirect crawlers to this service
+1.1. reate a service adding static metadata information for the crawlers 
+1.1. Redirect crawlers to this service
 1. Depend on JS rendering of google (since August 2014)
-a. Add metadata when bot is crawling page (depending on permalink content)
+1.1. Add metadata when bot is crawling page (depending on permalink content)
 
 # Implementation
 ## Create sitemaps containing permalinks
