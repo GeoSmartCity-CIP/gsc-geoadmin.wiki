@@ -6,10 +6,10 @@ The main objective of the SEO (Search Engine Optimization) work is to provide cr
 1. Assure metadata (page title, keywords, description, twitter/fb tags) is correct and available
 1. Bot detection: `_escaped_fragment_=` parameter
 1. Snapshot based (until August 2014)
-1.1. reate a service adding static metadata information for the crawlers 
-1.1. Redirect crawlers to this service
-1. Depend on JS rendering of google (since August 2014)
-1.1. Add metadata when bot is crawling page (depending on permalink content)
+    - ceate a service adding static metadata information for the crawlers 
+    - Redirect crawlers to this service
+1. Depend on JS rendering of google (since August 2014, see references below)
+    - Add metadata when bot is crawling page (depending on permalink content)
 
 # Implementation
 ## Create sitemaps containing permalinks
@@ -88,3 +88,9 @@ PHANTOMJS, PYTHON, SELENIUM
 http://lfhck.com/question/414042/is-there-a-way-to-use-phantomjs-in-python
 http://stackoverflow.com/questions/13287490/is-there-a-way-to-use-phantomjs-in-python
 http://stackoverflow.com/questions/13944518/how-to-scrape-links-with-phantomjs
+
+GOOGLE CRAWLER JS EXECUTION
+http://www.rimmkaufman.com/blog/googlebot-crawling-javascript-site-ready/03062014/
+http://googlewebmastercentral.blogspot.ch/2014/05/understanding-web-pages-better.html
+http://ng-learn.org/2014/05/SEO-Google-crawl-JavaScript/
+http://searchengineland.com/google-can-now-execute-ajax-javascript-for-indexing-99518
