@@ -13,7 +13,7 @@ The main objective of the SEO (Search Engine Optimization) work is to provide cr
 
 # Current state
 ![Index status](http://i.imgur.com/jsIMta8.png)
-
+![Errors](http://i.imgur.com/02QUzKu.png)
 
 # Implementation
 ## Create sitemaps containing permalinks
