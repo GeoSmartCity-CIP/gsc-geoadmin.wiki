@@ -12,8 +12,8 @@ The main objective of the SEO (Search Engine Optimization) work is to provide cr
     - Add metadata when bot is crawling page (depending on permalink content)
 
 # Current state
-![Index status](http://imgur.com/jsIMta8)
-http://imgur.com/jsIMta8
+![Index status](http://i.imgur.com/jsIMta8.png)
+
 
 # Implementation
 ## Create sitemaps containing permalinks
