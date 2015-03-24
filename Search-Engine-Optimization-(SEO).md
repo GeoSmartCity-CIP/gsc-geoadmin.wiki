@@ -26,6 +26,7 @@ The main objective of the SEO (Search Engine Optimization) work is to provide cr
 1. Combinatory of categories (cities + hiking layer, cities + national map division etc...)
 
 ## Create a service adding static metadata information for the crawlers
+***This is done on the client side using javascript***
 Metadata information are placed in a special popup instance at the start of the html document. Otherwise, the page recieved by the crawlers is identical to standard map.geo.admin.ch; in order to avoid cloaking (see references below). The input for the meta-information is the permalink passed to the application. All additional information will be derived from these parameters.
 
 This approach allows the crawlers to index links found in our sitemaps (category A), but also links found in the wild (category B), like twitter, facebook, blogs, journals, etc. Category B links usually increase the ranking of a given link.
