@@ -11,6 +11,9 @@ The main objective of the SEO (Search Engine Optimization) work is to provide cr
 1. Depend on JS rendering of google (since August 2014, see references below)
     - Add metadata when bot is crawling page (depending on permalink content)
 
+# Current state
+
+
 # Implementation
 ## Create sitemaps containing permalinks
 
