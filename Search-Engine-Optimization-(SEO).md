@@ -3,8 +3,13 @@ The main objective of the SEO (Search Engine Optimization) work is to provide cr
 
 # Principles
 1. Create sitemaps containing permalinks
-1. Create a service adding static metadata information for the crawlers 
-1. Redirect crawlers to this service
+1. Assure metadata (page title, keywords, description, twitter/fb tags) is correct and available
+1. Bot detection: `_escaped_fragment_=` parameter
+1. Snapshot based (until August 2014)
+a. Create a service adding static metadata information for the crawlers 
+b. Redirect crawlers to this service
+1. Depend on JS rendering of google (since August 2014)
+a. Add metadata when bot is crawling page (depending on permalink content)
 
 # Implementation
 ## Create sitemaps containing permalinks
@@ -13,10 +18,11 @@ The main objective of the SEO (Search Engine Optimization) work is to provide cr
 1. All public topics
 1. All layers of all public topics
 1. The above in all 4 languages
+1. All adresses from the register layer (2 million links)
 
 ### Ideas for other sitemap permalinks (TODO)
 1. Administrative units (cities, districts, cantons and npa)
-1. Features (Addresses, national maps division etc...)
+1. Features (national maps division etc...)
 1. Combinatory of categories (cities + hiking layer, cities + national map division etc...)
 
 ## Create a service adding static metadata information for the crawlers
