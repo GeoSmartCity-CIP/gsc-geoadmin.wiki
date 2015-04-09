@@ -5,11 +5,11 @@
 * [Javascript](#javascript)
 * [OpenLayers](#openlayers)
 * [CSS](#CSS)
-* [HTML 5](#HTML-5)
-* [AppCache](#AppCache)
-* [JPG, PNG, SVG](#JPG-PNG-SVG)
-* [Webpage Analysts](#Webpage-analysts)
-* [General web tools](#General-WebTools)
+* [HTML 5](#html-5)
+* [AppCache](#appcache)
+* [JPG, PNG, SVG](#jpg-png-svg)
+* [Webpage Analysts](#webpage-analysts)
+* [General web tools](#general-webtools)
 
 ## Javascript
 ## OpenLayers
