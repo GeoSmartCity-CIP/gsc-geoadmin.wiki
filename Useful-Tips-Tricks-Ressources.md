@@ -34,9 +34,15 @@ PNG: tinyPNG
 SVG: How to scale?
  * http://css-tricks.com/scale-svg/
 
-## Potential Improvements
+## Webpage analysts
 Google dev Pagespeed insights
  * https://developers.google.com/speed/pagespeed/insights/?url=http%3A%2F%2Fmap.geo.admin.ch%2F
+
+Testsize 
+ * http://www.testize.com/
+
+Modern.ie
+ * https://www.modern.ie/
 
 ## Javascript Code Performance
 * http://jsperf.com/
