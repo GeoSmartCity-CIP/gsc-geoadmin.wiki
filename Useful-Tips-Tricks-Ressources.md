@@ -28,6 +28,9 @@ AppCache on HTML 5 Rocks
  * http://www.html5rocks.com/en/tutorials/appcache/beginner/?redirect_from_locale=fr
 
 ## JPG, PNG, SVG
+JPG 
+ * http://jpeg-optimizer.com/
+
 PNG: tinyPNG
  * https://tinypng.com/
 
