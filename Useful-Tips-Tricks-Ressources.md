@@ -42,6 +42,9 @@ SVG: How to scale?
 Google dev Pagespeed insights
  * https://developers.google.com/speed/pagespeed/insights/?url=http%3A%2F%2Fmap.geo.admin.ch%2F
 
+Webpagetest
+ * http://www.webpagetest.org/
+
 Testsize 
  * http://www.testize.com/
 
