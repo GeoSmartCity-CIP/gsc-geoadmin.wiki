@@ -1,5 +1,5 @@
 # Questions for GeoAdmin gurus
-**Do we really need this stupid QA ?**
+**Do we really need this stupid QA?**
   Yes, it would be nice to have it! :+1: 
 
 **Where could I find GeoAdmin documentation?**
@@ -8,6 +8,6 @@
 
 **Are there any simple examples of usage?**
 
-**Do we have to run our own instance of geoadmin3 or can we just use the library?**
+**Do we have to run our own instance of geoadmin3 or just use the geoadmin libraries?**
 
-**Does GeoAdmin have any kind of user graphical interface (ex. modal window) ?**
+**Does GeoAdmin have any kind of user graphical interface (ex. modal window)?**
