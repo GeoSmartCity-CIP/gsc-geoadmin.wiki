@@ -8,4 +8,6 @@
 
 **Are there any simple examples of usage?**
 
+**Do we have to run our own instance of geoadmin3 or can we just use the library?**
+
 **Does GeoAdmin have any kind of user graphical interface (ex. modal window) ?**
