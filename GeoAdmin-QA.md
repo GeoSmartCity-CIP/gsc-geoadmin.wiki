@@ -12,6 +12,6 @@
 
 **What are the requirements for hosting? Can it be done in Linux and Windows**
 
-**How can we localize the text data? **
+**How can we localize the text data?**
 
-**Can be web client used separately? **
+**Can be web client used separately?**
