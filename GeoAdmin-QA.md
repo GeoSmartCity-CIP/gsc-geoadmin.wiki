@@ -10,8 +10,8 @@
 
 **Does GeoAdmin have any kind of user graphical interface (ex. modal window)?**
 
-**What are the requirements for hosting? Can it be done in Linux and Windows **
+**What are the requirements for hosting? Can it be done in Linux and Windows**
 
 **How can we localize the text data? **
 
-** Can be web client used separately? **
+**Can be web client used separately? **
